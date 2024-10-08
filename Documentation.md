@@ -14,7 +14,9 @@ How to reach the future state
 # User Requirements
 
 As a User I wanna create a todo list
+
 As a User I wanna delete created todo lists when I no longer need them
+
 As a User I wanna 
 
 # Architecture
