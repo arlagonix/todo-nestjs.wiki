@@ -17,7 +17,9 @@ As a User I wanna create a todo list
 
 As a User I wanna delete created todo lists when I no longer need them
 
-As a User I wanna 
+As a User I wanna edit the content of created items if I found out I need to change them
+
+As a User I wanna be able to check and uncheck todo items
 
 # Architecture
 
